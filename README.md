@@ -1,7 +1,7 @@
 ### 👋 Hi! I'm Michele.
 👋 Hi! I'm Michele.
 
-🔭 I'm interested in Vision & Language, XAI, NLP, NLG, and Computer Vision, training/inference, quantization and complex Agentic systems systems. I'm an AI research engineer and I hold PhD in AI where I focused on VLMs and XAI.
+🔭 I'm interested in LLMs, Vision & Language Models, XAI, NLP, NLG, and Computer Vision, training/inference, quantization and complex Agentic systems. I'm an AI research engineer and I hold PhD in AI where I focused on VLMs and XAI.
 In my free time a experiment building tools and apps.
 
 Checkout [my personal webpage](https://michelecafagna26.github.io) for more.✨
